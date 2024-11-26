@@ -1,14 +1,13 @@
 ## Introduction
 
-The latest version of macOS, macOS Sequoia introduces a range of new features and enhancements, designed to improve productivity, creativity, and device integration. This release focuses on streamlining workflows, enhancing user experiences, and strengthening security across Apple devices.
-
+macOS Sequoia (Version 15.1.1) introduces a range of new features and enhancements to improve productivity, creativity, and device integration. This release focuses on streamlining workflows, enhancing user experiences, and strengthening security across Apple devices.
 
 ## Headline Features
 
 ### iPhone Mirroring
 
-Allows users to mirror their iPhone screen directly on their Mac, enabling seamless access to apps and content.
-Supports interactions such as app usage, message replies, and browsing notifications via the Mac interface.
+- Allows users to mirror their iPhone screen directly on their Mac, enabling seamless access to apps and content.
+- Supports interactions such as app usage, message replies, and browsing notifications via the Mac interface.
 
 ![iphone-mirroring](https://github.com/user-attachments/assets/46d02801-7f36-4424-87f2-86aa236deca2)
 
@@ -40,30 +39,33 @@ Provides improved call handling and messaging across devices, ensuring users sta
 
 ### Messages Upgrades
 
-- Text Effects: Amplify the iMessages with animated text styles like "explode" or "ripple."
-- Send Later: Schedule messages to send at a later time.
-- Emoji and Sticker Tapbacks: React to messages with any emoji or sticker, and access frequent reactions easily.
+- **Text Effects:** Amplify the iMessages with animated text styles like "explode" or "ripple."
+- **Send Later:** Schedule messages to be sent at a later time.
+- **Emoji and Sticker Tapbacks:** React to messages with any emoji or sticker, and access frequent reactions easily.
  
 ### Safari Improvements
 
-- Highlights and Distraction Control: Extract key webpage details and hide disruptive elements for focused browsing.
-- Passwords App: View and manage website credentials and sync them securely across devices.
-- Notes Application
-- Live Transcriptions: Automatically transcribe and summarize audio recordings within notes.
-- Math Expressions: Instantly solve mathematical equations entered into a note.
-- Collapsible Sections: Organize long notes by hiding or revealing content with a click.
+- **Highlights and Distraction Control:** Extract key webpage details and hide disruptive elements for focused browsing.
+- **Passwords App:** View and manage website credentials and sync them securely across devices.
+
+### Notes Application
+
+- **Live Transcriptions:** Automatically transcribe and summarize audio recordings within notes.
+- **Math Expressions:** Instantly solve mathematical equations entered into a note.
+- **Collapsible Sections:** Organize long notes by hiding or revealing content with a click.
 
 ### Maps Enhancements
 
-- Topographic Maps: View trails, contour lines, and elevations for hikes in U.S. national parks.
-- Custom Routes: Create personalized walking or hiking paths, save them for offline use, and access them in a unified Places Library.
-- Accessibility Updates
-- Vocal Shortcuts: Create custom voice commands for users with atypical speech patterns.
+- **Topographic Maps:** View trails, contour lines, and elevations for hikes in U.S. national parks.
+- **Custom Routes:** Create personalized walking or hiking paths, save them for offline use, and access them in a unified Places Library.
+
+### Accessibility Updates
+- **Vocal Shortcuts:** Create custom voice commands for users with atypical speech patterns.
 
 ### AirPods Integration
 
-- Voice Isolation: Clearer call quality, even in noisy environments.
-- Personalized Spatial Audio: Enhanced immersive sound for gaming and media.
+- **Voice Isolation:** Clearer call quality, even in noisy environments.
+- **Personalized Spatial Audio:** Enhanced immersive sound for gaming and media.
 
 ### Bug Fixes and Security Updates
 
