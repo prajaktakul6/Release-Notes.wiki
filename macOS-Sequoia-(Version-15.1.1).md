@@ -27,7 +27,7 @@ Streamlines transitions between devices, making it easier to pick up tasks or co
 
 Provides improved call handling and messaging across devices, ensuring users stay connected without needing to switch screens.
 
-## Enhancements & Key Features
+## Enhancements & Bug Fixes
 
 ### iPhone Integration
 
