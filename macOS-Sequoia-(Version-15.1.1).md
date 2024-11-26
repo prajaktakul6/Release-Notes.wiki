@@ -31,11 +31,11 @@ Provides improved call handling and messaging across devices, ensuring users sta
 
 ### iPhone Integration
 
-- iPhone Mirroring: Access and control your iPhone directly on your Mac, including using apps, browsing notifications, and transferring files with drag-and-drop functionality.
-- Keyboard and Trackpad Support: Seamlessly interact with iPhone apps using Mac’s input devices.
+- **iPhone Mirroring:** Access and control your iPhone directly on your Mac, including using apps, browsing notifications, and transferring files with drag-and-drop functionality.
+- **Keyboard and Trackpad Support:** Seamlessly interact with iPhone apps using Mac’s input devices.
 - Enhanced Multitasking
-- Window Tiling: Simplify workspace organization with intuitive drag-to-edge tiling and keyboard shortcuts for quick window arrangements.
-- Presenter Preview: Preview shared content during video conferencing for smoother presentations.
+- **Window Tiling:** Simplify workspace organization with intuitive drag-to-edge tiling and keyboard shortcuts for quick window arrangements.
+- **Presenter Preview:** Preview shared content during video conferencing for smoother presentations.
 
 ### Messages Upgrades
 
